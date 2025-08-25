@@ -13,10 +13,10 @@ public class Main {
         // System.out.println(top);
         // System.out.println(stack);
 
-        String str = "sacul";
-        StringReverser reverser = new StringReverser();
-        var result = reverser.reverse(str);
-        System.out.println(result);
+        // String str = "sacul";
+        // StringReverser reverser = new StringReverser();
+        // var result = reverser.reverse(str);
+        // System.out.println(result);
 
 
         // ----------- LinkedList -----------
